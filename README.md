@@ -30,9 +30,9 @@ Este proyecto es un programa en Python que permite revisar y validar sesiones re
 ## Autor
 
 - Jonathan Sanchez
-- Grupo 980
+- Grupo-980
 - Ingeniería de Telecomunicaciones
 
 ## Nota
 
-Este código es de autoría propia y fue desarrollado como parte de la fase 5 de la práctica o tarea.
+Este código es de autoría propia y fue desarrollado como parte de la Fase 5 - Evaluación Final POA.
