@@ -20,7 +20,7 @@ CLICKS_BAJA = 3
 # Ejemplo de uso:
 # 1) Selecciona la opción 1 para ver el informe de sesiones.
 # 2) El programa muestra cada sesión y su clasificación.
-# 3) Si eliges opción 2, puedes cambiar duración y clics de una sesión.
+# 3) Si eliges opción 2, puedes cambiar la duración y los clics de una sesión.
 # 4) Después de actualizar, vuelve a la opción 1 para ver los nuevos resultados.
 
 # ------------------------------------------------------------
